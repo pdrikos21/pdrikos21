@@ -14,7 +14,7 @@ Interactive tools that explain computer science fundamentals to beginners.
 | OOP Garage | Object-oriented programming through vehicles | [Live](https://pdrikos21.github.io/oop-garage) · [Code](https://github.com/pdrikos21/oop-garage) |
 | Data Structures Lab | Arrays, stacks, queues, linked lists, hash tables and binary search trees, step by step | [Live](https://pdrikos21.github.io/data-structures-lab) · [Code](https://github.com/pdrikos21/data-structures-lab) |
 | Netpbm Lab | How images work, following one pixel from colour to grey to black and white, with a C converter and a React interface | [Live](https://pdrikos21.github.io/netpbm-lab) · [Code](https://github.com/pdrikos21/netpbm-lab) |
-
+| Bash Lab | Bash scripting through two converters, Roman numerals and Morse code, running in the browser | [Live](https://pdrikos21.github.io/bash-lab) · [Code](https://github.com/pdrikos21/bash-lab) |
 
 ## 🔌 IoT & Embedded
 
