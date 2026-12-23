@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Panagiotis 👋
 
-<!--
-**pdrikos21/pdrikos21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer working with C#/.NET, and an engineer at heart.
 
-Here are some ideas to get you started:
+I like building things across many fields: software engineering, machine learning, IoT, embedded systems, networking and more. This GitHub is where I explore all of it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Educational Labs
+
+Interactive tools that explain computer science fundamentals to beginners.
+
+| Project | What it teaches | Links |
+|---|---|---|
+| Sorting Visualizer | How sorting algorithms work, step by step | [Live](https://pdrikos21.github.io/sorting-visualizer) · [Code](https://github.com/pdrikos21/sorting-visualizer) |
+| OOP Garage | Object-oriented programming through vehicles | [Live](https://pdrikos21.github.io/oop-garage) · [Code](https://github.com/pdrikos21/oop-garage) |
+| Data Structures Lab | Arrays, stacks, queues, linked lists, hash tables and binary search trees, step by step | [Live](https://pdrikos21.github.io/data-structures-lab) · [Code](https://github.com/pdrikos21/data-structures-lab) |
+
+## 🔌 IoT & Embedded
+
+Projects that connect real hardware to real software.
+
+| Project | What it does | Built with | Links |
+|---|---|---|---|
+| TempStation | Measures room conditions with an ESP32 and a BME280 sensor, and shows them on a live dashboard | C++, ASP.NET Core, Blazor | [Code](https://github.com/pdrikos21/temp-station) |
+
+---
+
+🚀 **More projects are coming soon. Stay tuned!**
