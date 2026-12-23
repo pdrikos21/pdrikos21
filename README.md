@@ -4,7 +4,7 @@ Software developer working with C#/.NET, and an engineer at heart.
 
 I like building things across many fields: software engineering, machine learning, IoT, embedded systems, networking and more. This GitHub is where I explore all of it.
 
-## 🎓 Educational Labs
+## 🎓 University Projects
 
 Interactive tools that explain computer science fundamentals to beginners.
 
